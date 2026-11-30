@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="t d">
+  <title id="t">Cricket field showing the 30-yard circle</title>
+  <desc id="d">A top-down cricket field. The pitch is in the middle, surrounded by a dashed inner circle. During a powerplay only two fielders, shown in orange, may stand outside the circle; the other fielders, in blue, are inside it.</desc>
+  <circle cx="250" cy="250" r="235" fill="#3c8c5a"/>
+  <circle cx="250" cy="250" r="235" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="250" cy="250" r="125" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 8"/>
+  <rect x="238" y="205" width="24" height="90" fill="#d9c79a"/>
+  <g fill="#1d4f91" stroke="#ffffff" stroke-width="2">
+    <circle cx="250" cy="185" r="9"/>
+    <circle cx="250" cy="312" r="9"/>
+    <circle cx="190" cy="215" r="9"/>
+    <circle cx="315" cy="220" r="9"/>
+    <circle cx="180" cy="290" r="9"/>
+    <circle cx="320" cy="300" r="9"/>
+    <circle cx="225" cy="340" r="9"/>
+    <circle cx="290" cy="165" r="9"/>
+    <circle cx="200" cy="165" r="9"/>
+  </g>
+  <g fill="#d9601b" stroke="#ffffff" stroke-width="2">
+    <circle cx="100" cy="160" r="10"/>
+    <circle cx="400" cy="350" r="10"/>
+  </g>
+  <text x="250" y="145" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">30-yard circle</text>
+</svg>

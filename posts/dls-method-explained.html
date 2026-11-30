@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The DLS Method Explained: Rain-Affected Cricket Matches | The Stat Pitch</title>
+  <meta name="description" content="How the Duckworth-Lewis-Stern (DLS) method sets revised targets in rain-shortened one-day and T20 matches, in plain language.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="../index.html">The Stat <span>Pitch</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../records.html">Records</a></li>
+          <li><a href="../glossary.html">Glossary</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <span class="tag">Cricket</span>
+      <h1>The DLS method explained</h1>
+      <p class="lede">When rain cuts a one-day or T20 match short, the target changes. The Duckworth-Lewis-Stern (DLS) method is how it's worked out.</p>
+
+      <h2>Why a simple run rate doesn't work</h2>
+      <p>Imagine a team chasing 250 in 50 overs, and rain cuts their innings to 25 overs. Halving the target to 125 sounds fair, but it isn't. A team with 25 overs and all 10 wickets can bat far more aggressively than a team pacing a 50-over chase, so 125 would be too easy.</p>
+
+      <h2>The key idea: resources</h2>
+      <p>DLS treats a batting side as having two resources: <strong>overs left</strong> and <strong>wickets in hand</strong>. At the start of an innings, a team has 100% of its resources. Every over bowled and every wicket lost uses some of them up.</p>
+      <p>Wickets matter as much as overs. With 10 overs left and 8 wickets in hand, a team can swing freely. With 10 overs left and 1 wicket in hand, it can't, even though the overs are the same.</p>
+
+      <h2>How the target is set</h2>
+      <ol>
+        <li>Work out the share of resources each team had available, based on the overs and wickets at each interruption.</li>
+        <li>If the chasing team had fewer resources, their target is scaled down to match.</li>
+        <li>If they had more, for example when the first innings was interrupted, the target can go up.</li>
+      </ol>
+      <p class="formula">Revised target ≈ first-innings score × (team 2 resources ÷ team 1 resources) + 1</p>
+      <p>That's the core idea for the common case where the chasing side loses overs. In practice, umpires and scorers use the official DLS software, which handles every kind of interruption.</p>
+
+      <h2>Where the name comes from</h2>
+      <p>The method was created by statisticians Frank Duckworth and Tony Lewis, and was known as Duckworth-Lewis. It was later updated by Steven Stern, which added the S.</p>
+
+      <p>Related: <a href="cricket-formats-test-odi-t20.html">how Test, ODI and T20 cricket differ</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <p>The Stat Pitch. Stats explained for fans of cricket and football.</p>
+    </div>
+  </footer>
+</body>
+</html>

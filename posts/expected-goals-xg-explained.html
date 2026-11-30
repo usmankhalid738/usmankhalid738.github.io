@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expected Goals (xG) Explained | The Stat Pitch</title>
+  <meta name="description" content="What expected goals (xG) means in football, how it's calculated, how to read it in a match report, and its limits.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="../index.html">The Stat <span>Pitch</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../records.html">Records</a></li>
+          <li><a href="../glossary.html">Glossary</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <span class="tag">Football</span>
+      <h1>Expected goals (xG) explained</h1>
+      <p class="lede">xG is now in most match reports. It answers a simple question: how good were a team's chances?</p>
+
+      <h2>What xG measures</h2>
+      <p>Every shot gets a value between 0 and 1: the chance that a shot like it, taken from that position, ends up as a goal. The value comes from thousands of past shots with similar features, such as:</p>
+      <ul>
+        <li>Distance and angle to the goal</li>
+        <li>Which body part was used (foot or head)</li>
+        <li>How the chance was created (a cross, a through ball, a set piece)</li>
+        <li>Whether it was a penalty</li>
+      </ul>
+      <p>A tap-in from a yard out might be worth 0.9 xG. A shot from 30 yards might be worth 0.03. Penalties are usually valued at around 0.75 to 0.8, depending on the model.</p>
+      <figure>
+        <img src="../images/xg-shot-map.svg" alt="Shot map: shots close to goal have large circles and high xG values; shots from far out have small circles and values around 0.03." width="600" height="400">
+        <figcaption>An example shot map. The closer and more central the shot, the bigger its xG. Values are illustrative.</figcaption>
+      </figure>
+
+      <h2>Reading xG in a match report</h2>
+      <p>Add up a team's shot values and you get its xG for the match.</p>
+      <table>
+        <caption>Example match</caption>
+        <thead>
+          <tr><th scope="col">Team</th><th scope="col">Goals</th><th scope="col">xG</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Home</td><td>1</td><td>2.4</td></tr>
+          <tr><td>Away</td><td>2</td><td>0.8</td></tr>
+        </tbody>
+      </table>
+      <p>The away team won, but the home team created much better chances. Over a whole season, teams that keep creating more xG than they concede tend to climb the table, even if single results go against them.</p>
+
+      <h2>Where xG falls short</h2>
+      <ul>
+        <li>It only values shots that were taken, not good moves that ended without one.</li>
+        <li>It doesn't fully capture finishing skill. Some players beat their xG season after season.</li>
+        <li>Different providers use different models, so xG figures can vary between sites.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <p>The Stat Pitch. Stats explained for fans of cricket and football.</p>
+    </div>
+  </footer>
+</body>
+</html>
